@@ -11,7 +11,7 @@ COPY . .
 
 # Whenever a new build of the ghcr.io/mshekow/python-azure-linux:3.12 image is available, a tool like Renovate Bot
 # can update the sha256 digest
-FROM ghcr.io/mshekow/python-azure-linux:3.12@sha256:d240077979d41ecdc7e3143f93cb7e1d71a47f7f0791c9911a6f180c53fdffc1 AS final
+FROM ghcr.io/mshekow/python-azure-linux:3.12@sha256:eec7e945fdab75386b9a39d73557134a0b2296b0b4325b0e7b4b342533a2a915 AS final
 ARG VIRTUAL_ENV
 WORKDIR /app
 ENV PATH="$VIRTUAL_ENV/bin:$PATH"
